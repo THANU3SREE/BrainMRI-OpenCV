@@ -73,11 +73,10 @@ Run the Streamlit app:
 ```sh
 streamlit run app.py
 ```
-## Project Demo
 
 
 
-https://github.com/HalemoGPA/BrainMRI-Tumor-Classifier-Pytorch/assets/73307941/ed102d41-6084-4b88-ab92-07e532481ea9
+
 
 
 
@@ -99,7 +98,7 @@ streamlit run app.py
 
 
 ## Results
-The model achieves an accuracy of 99.3% on the test set. Training and validation loss and accuracy plots are provided to visualize the model's performance. Confusion matrices illustrate the classification performance on the test set.
+The model achieves an accuracy of 91.3% on the test set. Training and validation loss and accuracy plots are provided to visualize the model's performance. Confusion matrices illustrate the classification performance on the test set.
 
 ## Acknowledgments
 - The dataset is provided by [MASOUD NICKPARVAR](https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset) on Kaggle.
